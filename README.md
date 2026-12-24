@@ -2,6 +2,8 @@
 
 專為**補習班日常收支管理**設計的自動化記帳系統。老師或行政人員只需在 LINE 中輸入記帳文字，或是直接拍照上傳發票/收據，系統便會透過 **Gemini Vision OCR** 與 **LLM 智慧解析引擎** 將資料解析為結構化內容，並自動寫入 Notion 的記帳資料庫。
 
+> **Repository status：superseded / archive candidate**。此 repo 是前代/中繼 fork，已不再代表正式產品實作；**請不要從這裡部署或繼續開發**。canonical production source 是 [`emting/LINE-Notion-AccountBook`](https://github.com/emting/LINE-Notion-AccountBook)。保留此 repo 僅供歷史查閱；是否封存 repo 需由 owner 另行決定。
+
 ## 🌟 核心特色 (v3.1.0 新增與優化)
 
 - **Gemini Vision OCR 圖片解析**：上傳發票或收據，自動辨識金額、消費對象與品項。
